@@ -1,0 +1,4 @@
+[core]
+    remote = akkiremote
+['remote "akkiremote"']
+    url = s3://snehaldvcbucket
